@@ -1,4 +1,6 @@
 # NacionalUrbenia
+Software protegido por © 2026. Todos los derechos reservados.
+
 Código fuente de la página web de la Magnífica República de Urbenia.
 
 # Tecnologías
