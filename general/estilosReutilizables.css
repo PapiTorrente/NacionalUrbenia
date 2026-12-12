@@ -95,12 +95,18 @@
 	box-shadow: 0px 4px black;
 }
 
+@media (max-width: 340px) {
+	.contenedorBotones {
+		display: grid;
+	}
+}
+
 /* Próximamente cambiar a 500px para hacer la animación*/
 .logoContenido {
 	border-radius: 4px;
     box-shadow: 0px 0px 8px black;
-	animation: achicar 5s linear;
-	animation-timeline: scroll();
+	animation: achicar both;
+	animation-timeline: view(0% 50%);
 }
 
 /* 
